@@ -83,4 +83,4 @@ A new Daily Storm arrives every day, the same for every player. Win it to build 
 
 ---
 
-Made by **Sarkade**.
+Made by **Sumit Sarkar**.
